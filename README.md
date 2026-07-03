@@ -1,4 +1,4 @@
-# Module 2 Critical Thinking
+# Module 3 Critical Thinking
 ---
 ## Inlcuded Files:
 - .gitignore
